@@ -1,0 +1,66 @@
+{
+  "_comment": "Sample intake form for the Real Estate AI Channel. Fill in all required fields before starting content production.",
+  "content_type": "market_update",
+  "market": {
+    "city": "Austin",
+    "state": "TX",
+    "zip_codes": ["78701", "78702", "78703"],
+    "msa": "Austin-Round Rock-Georgetown, TX"
+  },
+  "target_audience": "buyers",
+  "key_data_points": [
+    {
+      "metric": "median_sale_price",
+      "value": 485000,
+      "unit": "USD",
+      "period": "May 2026",
+      "change_pct": -3.2,
+      "change_period": "year-over-year"
+    },
+    {
+      "metric": "active_listings",
+      "value": 4821,
+      "unit": "count",
+      "period": "May 2026",
+      "change_pct": 18.7,
+      "change_period": "year-over-year"
+    },
+    {
+      "metric": "days_on_market",
+      "value": 34,
+      "unit": "days",
+      "period": "May 2026",
+      "change_pct": 6.3,
+      "change_period": "year-over-year"
+    },
+    {
+      "metric": "months_of_supply",
+      "value": 3.8,
+      "unit": "months",
+      "period": "May 2026",
+      "note": "Balanced market threshold is 4–6 months"
+    }
+  ],
+  "local_hook": "New tech campus announced near Domain district — expected to bring 2,000 jobs by Q4 2026",
+  "call_to_action": {
+    "text": "Drop your zip code in the comments and I'll tell you exactly what the market looks like in your neighborhood",
+    "type": "engagement",
+    "url": null
+  },
+  "production": {
+    "output_formats": ["youtube_video", "newsletter"],
+    "target_duration_seconds": 240,
+    "publish_date": "2026-06-24",
+    "newsletter_send_date": "2026-06-24",
+    "subscriber_segment": "buyers"
+  },
+  "brand": {
+    "channel_name": "Real Talk Real Estate",
+    "avatar_voice": "professional_female_us",
+    "color_scheme": {
+      "primary": "#1A3C5E",
+      "accent": "#E8A838",
+      "background": "#FFFFFF"
+    }
+  }
+}
